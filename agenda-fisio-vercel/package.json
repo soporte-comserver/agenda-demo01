@@ -1,0 +1,20 @@
+{
+  "name": "agenda-fisio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agenda de citas con reservas en línea y botones de WhatsApp para el fisioterapeuta. Desarrollado por COMSERVER.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.4",
+    "next": "^15.3.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  }
+}
