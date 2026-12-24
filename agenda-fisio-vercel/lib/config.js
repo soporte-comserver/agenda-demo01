@@ -5,8 +5,8 @@ export const CONSULTORIO = {
   nombre: 'Fisio Activa',
   fisio: 'Lic. Ana Torres',
   direccion: 'Av. Ejemplo 123, Col. Centro, CDMX',
-  telefono: '55 5500 1000',
-  whatsapp: '5555001000', // WhatsApp Business del consultorio, 10 dígitos
+  telefono: '56 6040 9621',
+  whatsapp: '5660409621', // WhatsApp Business del consultorio, 10 dígitos (sin +52)
   iniciales: 'FA',
 };
 
